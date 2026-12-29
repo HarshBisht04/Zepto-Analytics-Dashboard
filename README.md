@@ -2,7 +2,7 @@
 
 An interactive **Microsoft Excel** dashboard built to analyze **1,830 unique SKUs** across pricing segments, discount tiers, savings impact, and inventory availability.
 
-![Zepto Dashboard](zepto_dashboard.png)
+![Zepto Dashboard](zepto_dashboard.png.png)
 
 ## Key Metrics
 - **Total Unique SKUs:** 1,830 (after deduplication)
